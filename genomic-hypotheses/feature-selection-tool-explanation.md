@@ -1,0 +1,9 @@
+
+# 🧬 Summary of WS-ASD Hypothetical Candidate Gene Feature Expression (Python File you can run in Google Colab)
+[This tool](https://github.com/curiousquantumelephant777/Endogenous-Psychedelic-States-ASD-WS-Theory/blob/main/src/copy-asd-ws-feature-selection-pipeline) that you can run in a Colab notebook explores gene expression patterns in the NCBI GEO dataset GSE89594 to identify potential molecular biomarkers associated with Autism Spectrum Disorder (ASD) and Williams Syndrome (WBS).
+I used Python and GEOparse to download and organize the microarray data, extract sample information, and separate the dataset into three groups: Control, ASD, and WBS.
+
+This is a machine learning pipeline using Random Forest and Support Vector Machines (SVM) to look for patterns in gene expression that distinguish the groups. The models include feature selection using ANOVA F-tests and data standardization to help identify the most informative gene probes.
+I then examine the strongest predictive features, map their probe IDs to official HUGO Gene Symbols, and investigate the biological functions of some of the genes identified, including BAZ1B, ABHD11, and SIAH1. I'm particularly interested in how these expression patterns might relate to the underlying molecular differences between ASD and WBS. I'm especially interested in the identification of *GDNF* alpha 4 as a potential candidate gene, which connects nicely to my [GDNF repository](https://github.com/curiousquantumelephant777/Holistic-GDNF-Stimulation-ASD-Theory/blob/main/GDNF_Ibogaine_Neurotrophic_Upregulation.md).
+
+Important Note: The machine learning models achieved approximately 68% classification accuracy. Gene probes that contributed to the predictions should be considered potential biomarker candidates rather than validated disease biomarkers. Their predictive value and biological relevance needs further investigation using independent datasets and additional validation.
