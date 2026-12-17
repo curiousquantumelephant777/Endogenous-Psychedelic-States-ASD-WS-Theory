@@ -13,6 +13,15 @@ To investigate this, I first tried out Matteo Pellegrini's Epigenetic Pacemaker 
 
 I applied the Epigenetic Pacemaker algorithm to two publicly available GEO DNA methylation datasets: GSE53162, containing postmortem prefrontal cortex samples, and GSE131706, containing samples from the subventricular zone of the lateral ventricles.
 
+---
+
+<figure>
+  <img src="https://github.com/curiousquantumelephant777/Endogenous-Psychedelic-States-ASD-WS-Theory/blob/main/images/Epigenetic%20Pacemaker%20GSE131706.png" alt="Diagram" width="600">
+  <figcaption><em>Figure 1. Epigenetic Pacemaker model applied to postmortem subventricular zone methylation data (GSE131706, n = 17 controls, n = 17 ASD cases). Predicted epigenetic state is plotted against chronological age using a model fitted on the top 100 age-correlated CpGs in controls (dashed green trendline).</em></figcaption>
+</figure>
+
+---
+
 In the prefrontal cortex dataset, the predicted epigenetic state appeared elevated relative to the control trajectory in several autism samples. In the subventricular zone dataset, several autism observations appeared below the control trajectory, suggesting that the relationship between chronological age and predicted epigenetic state may differ between brain regions.
 
 These preliminary observations motivate further investigation into potential tissue-specific differences in epigenetic aging and developmental methylation patterns in autism. Given the limited sample sizes and exploratory nature of this analysis, these patterns should not be interpreted as evidence of accelerated or decelerated biological aging.
